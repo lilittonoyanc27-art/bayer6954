@@ -1,0 +1,6 @@
+{
+  "name": "¡Hola España! - Իսպաներեն Զբոսաշրջիկների համար",
+  "description": "Ինտերակտիվ հայալեզու հավելված իսպաներեն սովորելու և Իսպանիայում զբոսաշրջային իրավիճակներում կողմնորոշվելու համար:",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
